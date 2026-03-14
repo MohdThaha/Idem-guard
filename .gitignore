@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+saga-orchestrator/node_modules/
+
+# Build outputs
+dist/
+saga-orchestrator/dist/
+
+# Logs
+*.log
+saga-orchestrator/*.log
+
+# User-specific files
+.env
+.env.*
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
